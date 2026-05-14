@@ -1,0 +1,6 @@
+{
+  "name": "GoldPayments",
+  "description": "Global Fintech ecosystem for national and international payments, featuring a high-precision multi-currency ledger and deep-black premium aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["fintech", "financial-ledger", "international-transfers"]
+}
